@@ -4,11 +4,10 @@ public:
         int n = nums.size();
 
         unordered_set<int>st;
-        for(int i = 0 ; i < n ; i++){
 
-            if(st.count(nums[i])) return true;
-
-            st.insert(nums[i]);
+        for(auto& n : nums){
+            if(st.find(n)!=st.end()) return true;
+            st.insert(n);
         }
 
         return false;
