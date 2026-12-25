@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/abdul-rahman18/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0014-longest-common-prefix](https://github.com/abdul-rahman18/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/abdul-rahman18/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/abdul-rahman18/Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/abdul-rahman18/Leetcode/tree/master/0032-longest-valid-parentheses) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/abdul-rahman18/Leetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/abdul-rahman18/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0031-next-permutation](https://github.com/abdul-rahman18/Leetcode/tree/master/0031-next-permutation) |
 | [0049-group-anagrams](https://github.com/abdul-rahman18/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/abdul-rahman18/Leetcode/tree/master/0053-maximum-subarray) |
@@ -405,4 +407,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abdul-rahman18/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/abdul-rahman18/Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
