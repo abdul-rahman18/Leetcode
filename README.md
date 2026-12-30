@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/abdul-rahman18/Leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2963-count-the-number-of-good-partitions](https://github.com/abdul-rahman18/Leetcode/tree/master/2963-count-the-number-of-good-partitions) |
 | [2965-find-missing-and-repeated-values](https://github.com/abdul-rahman18/Leetcode/tree/master/2965-find-missing-and-repeated-values) |
+| [3151-special-array-i](https://github.com/abdul-rahman18/Leetcode/tree/master/3151-special-array-i) |
 | [3175-find-the-first-player-to-win-k-games-in-a-row](https://github.com/abdul-rahman18/Leetcode/tree/master/3175-find-the-first-player-to-win-k-games-in-a-row) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/abdul-rahman18/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/abdul-rahman18/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
